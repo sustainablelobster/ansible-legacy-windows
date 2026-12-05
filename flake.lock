@@ -1,17 +1,5 @@
 {
   "nodes": {
-    "actionlint-queue-patch": {
-      "flake": false,
-      "locked": {
-        "narHash": "sha256-iG9hUoW+IgFKWu2BVzvchubcXa0p7MoPhhdclzojDfc=",
-        "type": "file",
-        "url": "https://github.com/rhysd/actionlint/commit/644076a59742c2d1540ebd4686eab3c308f0e562.patch"
-      },
-      "original": {
-        "type": "file",
-        "url": "https://github.com/rhysd/actionlint/commit/644076a59742c2d1540ebd4686eab3c308f0e562.patch"
-      }
-    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1790450978,
@@ -47,7 +35,6 @@
     },
     "root": {
       "inputs": {
-        "actionlint-queue-patch": "actionlint-queue-patch",
         "nixpkgs": "nixpkgs",
         "pypsexec": "pypsexec",
         "sansldap": "sansldap"

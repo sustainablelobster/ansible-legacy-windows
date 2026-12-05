@@ -10,17 +10,12 @@
     url = "github:jborean93/pypsexec/v0.3.0";
     flake = false;
   };
-  inputs.actionlint-queue-patch = {
-    url = "file+https://github.com/rhysd/actionlint/commit/644076a59742c2d1540ebd4686eab3c308f0e562.patch";
-    flake = false;
-  };
 
   outputs =
     {
       nixpkgs,
       sansldap,
       pypsexec,
-      actionlint-queue-patch,
       ...
     }:
     let
@@ -28,7 +23,7 @@
       pkgs = nixpkgs.legacyPackages.${system};
       # Upstream PR 654 adds GitHub's queue syntax without relaxing other checks.
       actionlint = pkgs.actionlint.overrideAttrs (previous: {
-        patches = (previous.patches or [ ]) ++ [ actionlint-queue-patch ];
+        patches = (previous.patches or [ ]) ++ [ ./nix/patches/actionlint/concurrency-queue.patch ];
       });
       # Upstream AD's controller inventory uses this library, absent from nixpkgs.
       sansldapPackage = pkgs.python3Packages.buildPythonPackage {

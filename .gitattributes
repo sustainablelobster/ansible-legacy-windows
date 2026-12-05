@@ -6,3 +6,6 @@
 /legacy_ad/LICENSES/microsoft-ad-GPL-3.0-or-later.txt whitespace=-blank-at-eof
 /legacy_community_windows/LICENSE whitespace=-blank-at-eof
 /legacy_community_windows/LICENSES/community-windows-GPL-3.0-or-later.txt whitespace=-blank-at-eof
+
+# Unified diff context adds a space before the upstream Go indentation.
+/nix/patches/actionlint/concurrency-queue.patch whitespace=-space-before-tab
