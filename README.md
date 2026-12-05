@@ -7,7 +7,7 @@ Windows APIs. This checkout contains three independently versioned collections:
 | Collection                                                                        | Checkout version | Purpose                      | Upstream reference        |
 | --------------------------------------------------------------------------------- | ---------------- | ---------------------------- | ------------------------- |
 | [sustainablelobster.legacy_windows](legacy_windows/README.md)                     | 1.2.0            | Windows management           | `ansible.windows` 3.8.0   |
-| [sustainablelobster.legacy_ad](legacy_ad/README.md)                               | 1.0.0            | Active Directory automation  | `microsoft.ad` 1.12.1     |
+| [sustainablelobster.legacy_ad](legacy_ad/README.md)                               | 1.0.1            | Active Directory automation  | `microsoft.ad` 1.12.1     |
 | [sustainablelobster.legacy_community_windows](legacy_community_windows/README.md) | 1.0.0            | Community Windows automation | `community.windows` 3.3.0 |
 
 `legacy_windows` supplies the shared Windows execution runtime; `legacy_ad` and
@@ -54,7 +54,7 @@ install the local archives from the repository root:
 
 ```console
 just build
-ansible-galaxy collection install ./dist/sustainablelobster-legacy_windows-1.2.0.tar.gz ./dist/sustainablelobster-legacy_ad-1.0.0.tar.gz ./dist/sustainablelobster-legacy_community_windows-1.0.0.tar.gz --offline
+ansible-galaxy collection install ./dist/sustainablelobster-legacy_windows-1.2.0.tar.gz ./dist/sustainablelobster-legacy_ad-1.0.1.tar.gz ./dist/sustainablelobster-legacy_community_windows-1.0.0.tar.gz --offline
 ```
 
 See [Build and check](docs/development.md#build-and-check) for verification and

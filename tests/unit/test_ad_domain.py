@@ -152,6 +152,7 @@ def test_new_forest_uses_available_functional_defaults_and_disables_automatic_re
         0,
         {"changed": True, "reboot_required": True, "_do_action_reboot": False},
     )
+    runtime.forest.assert_not_called()
     settings = runtime.engine.run.call_args[0][0]
     assert settings == {
         "ReplicaOrNewDomain": "Domain",
@@ -179,6 +180,7 @@ def test_existing_reachable_forest_on_a_controller_is_idempotent(
         0,
         {"changed": False, "reboot_required": False, "_do_action_reboot": False},
     )
+    runtime.forest.assert_called_once_with(_DOMAIN)
     runtime.engine_factory.assert_not_called()
 
 

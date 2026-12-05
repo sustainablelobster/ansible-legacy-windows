@@ -299,7 +299,7 @@ def manage_domain(arguments, result):
         native.complete_legacy_levels(arguments["dns_domain_name"], True, result)
         return
     host_is_dc = native.is_domain_controller()
-    if native.forest_exists(arguments["dns_domain_name"]) and host_is_dc:
+    if host_is_dc and native.forest_exists(arguments["dns_domain_name"]):
         return
     engine = native.PromotionEngine()
     settings = _base_settings(engine)

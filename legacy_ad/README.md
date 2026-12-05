@@ -3,7 +3,7 @@
 Native Active Directory automation with Python 3.4.4-compatible Windows
 payloads, using the execution runtime from `sustainablelobster.legacy_windows`.
 
-Version 1.0.0 implements all 25 first-party module interfaces, six filters and
+Version 1.0.1 implements all 25 first-party module interfaces, six filters and
 LDAP inventory in the recorded upstream release. See [Coverage](docs/coverage.md)
 for verified workflows and independent black-box results, and [Usage](docs/usage.md)
 for capability requirements and meaningful differences. Execution observations
@@ -34,7 +34,7 @@ archives built from this checkout without contacting Galaxy, run from the
 repository root and supply both:
 
 ```console
-ansible-galaxy collection install ./dist/sustainablelobster-legacy_windows-1.2.0.tar.gz ./dist/sustainablelobster-legacy_ad-1.0.0.tar.gz --offline
+ansible-galaxy collection install ./dist/sustainablelobster-legacy_windows-1.2.0.tar.gz ./dist/sustainablelobster-legacy_ad-1.0.1.tar.gz --offline
 ```
 
 For downloaded archives, replace the paths with their saved locations. The

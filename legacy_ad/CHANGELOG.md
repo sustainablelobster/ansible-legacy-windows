@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1
+
+- Fix `domain` failing before promotion when a standalone server uses its own
+  IP address for DNS. Standalone servers now skip forest discovery and proceed
+  to forest creation. Existing domain controllers still check the requested forest.
+
 ## 1.0.0
 
 - Add native Python 3.4.4-compatible directory object, account, group, computer,
